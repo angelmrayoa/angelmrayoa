@@ -4,3 +4,5 @@
     <img alt="Ángel Rayo Acevedo on CertDirectory" src="https://certdirectory.io/badge/angel-rayo-acevedo.svg?style=card">
   </picture>
 </a>
+
+![Github stats](https://github-readme-stats.vercel.app/api?username=angelmrayoa)
